@@ -35,7 +35,7 @@ const About = () => {
             transition={{ duration: 0.6 }}
           >
             <p className="mb-5 text-sm font-semibold uppercase tracking-[0.2em] text-sky-400">
-              About PixelCraft
+              About KalaCraftz
             </p>
 
             <h2 className="text-4xl font-semibold leading-tight tracking-tight text-zinc-100 md:text-6xl">
@@ -44,7 +44,7 @@ const About = () => {
             </h2>
 
             <p className="mt-7 leading-8 text-zinc-400">
-              PixelCraft is an independent digital studio focused on
+              KalaCraftz is an independent digital studio focused on
               helping businesses build a meaningful presence online.
               We bring together creativity, design and technology to
               turn ideas into digital experiences.

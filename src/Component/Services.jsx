@@ -105,16 +105,7 @@ const Services = () => {
                   ))}
                 </div>
 
-                <div className="mt-8 flex items-center justify-between border-t border-zinc-800 pt-5">
-                  <span className="text-sm font-medium text-zinc-300">
-                    Explore Service
-                  </span>
-
-                  <ArrowUpRight
-                    size={19}
-                    className="text-sky-400 transition-transform group-hover:-translate-y-1 group-hover:translate-x-1"
-                  />
-                </div>
+              
               </motion.div>
             )
           })}

@@ -6,11 +6,11 @@ const Footer = () => {
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 md:flex-row">
 
         <a href="#home" className="text-2xl font-bold tracking-tight text-zinc-100">
-          PixelCraft<span className="text-sky-400">.</span>
+          KalaCraftz<span className="text-sky-400">.</span>
         </a>
 
         <p className="text-sm text-zinc-500">
-          © {new Date().getFullYear()} PixelCraft. All rights reserved.
+          © {new Date().getFullYear()} KalaCraftz. All rights reserved.
         </p>
 
         <a

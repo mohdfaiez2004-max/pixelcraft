@@ -30,12 +30,22 @@ const Navbar = () => {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
 
         {/* Logo */}
-        <a
-          href="#home"
-          className="text-2xl font-bold tracking-tight text-zinc-100"
-        >
-          PixelCraft<span className="text-sky-400">.</span>
-        </a>
+       
+{/* Logo */}
+<a
+  href="#home"
+  className="flex items-center gap-2.5"
+  aria-label="KalaCraftz Home"
+>
+  <span className="bg-gradient-to-br from-blue-500 to-cyan-400 bg-clip-text text-4xl font-extrabold leading-none text-transparent">
+    K
+  </span>
+
+  <span className="text-2xl font-bold tracking-tight text-zinc-100">
+    KalaCraftz
+  </span>
+</a>
+
 
         {/* Desktop Navigation */}
         <div className="hidden items-center gap-9 md:flex">
